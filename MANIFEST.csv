@@ -2,7 +2,7 @@ logical_path,stored_as,role,source,source_drive_id,bytes,sha256
 .dockerignore,.dockerignore,container build context,Artifact Docker packaging,,665,d67e5515b0f2ae5ab7af889a7097415ff18c6aeb94c50c6fc985a4a8404a6591
 .gitattributes,.gitattributes,Git checkout and LFS configuration,Artifact Git packaging,,121,369666eb4c8f0d918834eb7395044bd412c4a72e478743164b221f4a4b4226af
 .gitignore,.gitignore,Git working tree exclusions,Artifact Git packaging,,112,3d814b08fa03769128e79929c6872549d56a83081db191dee21c296441883b12
-DATASET_LICENSES.md,DATASET_LICENSES.md,dataset attribution and license information,Dataset source and license information supplied by the authors,,1154,bd95d3f4449a766ff99cab73572a7dcc03dc9ba238a3e045db8ed44366ef7a09
+DATASET_LICENSES.md,DATASET_LICENSES.md,dataset attribution and license information,Dataset source and license information supplied by the authors,,976,a5c7559aecbda3f8423e0259611cdbf7db5f89c50840b563ec93c94c1b29b4a6
 Datasets/Atmo1.csv,Datasets/Atmo1.csv,standardized raw event log,IoTJ SI/Datasets/Atmo1.csv,1oO2kgkPcWSPYwtlju5yG62HvvnOT2hos,14661452,fcc49fded8fbb801ff03832c8ce9f091cbb01036ca9724887aa9349cb1c9237a
 Datasets/HH102.csv,Datasets/HH102.csv,standardized raw event log,IoTJ SI/Datasets/HH102.csv,1EALNS-mDJrULWJLi33-Xc5Vz1QTeSomR,234369557,f07eddde03d05a12a726286a8428ef9148cfe5e1480ea487a4765538c71deda6
 Datasets/HouseA.csv,Datasets/HouseA.csv,standardized raw event log,IoTJ SI/Datasets/HouseA.csv,1XskSbnv0Km9VGqW4PhxRMtNd0ewRio0J,48188,863d705d95701a1d7721e771a3ebdec8af5ec65121cda92b57ac007181e1b8bd
