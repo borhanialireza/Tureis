@@ -1,0 +1,24 @@
+**
+!.dockerignore
+!.gitattributes
+!.gitignore
+!Dockerfile
+!README.md
+!DATASET_LICENSES.md
+!PAPER_COMPARISON.csv
+!Tureis_Camera_Ready.pdf
+!MANIFEST.csv
+!requirements.txt
+!run_tureis.py
+!verify_package.py
+!Tureis_Feature_Extraction_and_Fault_Injection.ipynb
+!Tureis_Training_and_Evaluation.ipynb
+!Datasets/Atmo1.csv
+!Datasets/HouseA.csv
+!Datasets/HH102.csv
+!Datasets/Tokyo.csv
+!Datasets/Tulum.csv
+!experiment_data/table3.zip
+!experiment_data/*/Intermediate/*_sensor_counts.csv
+!experiment_data/*/Tureis training/sensor_masking_*___sensor_wise_masking_learnable_mask_token.pt
+!experiment_data/*/Tureis training/*_val_max___sensor_wise_masking_learnable_mask_token.npy
